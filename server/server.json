@@ -1,0 +1,22 @@
+{
+  "debug": true,
+  "uid": "srv",
+  "broker": {
+    "host": "0.0.0.0",
+    "port": 1883,
+    "user": "***",
+    "pass": "***",
+    "keepalive": 60
+  },
+  "mqtt": {
+    "topic_in": "try.out",
+    "topic_out": "try.in",
+    "qos": 0
+  },
+  "crypto": {
+    "root_key_b64": "AAAAAAAAAAAAAAAAAAAAAA==",
+    "private_key_path": "keys/x25519_priv.pem",
+    "public_key_path": "keys/x25519_pub.pem",
+    "aad": "chat-v1"
+  }
+}
